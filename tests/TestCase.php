@@ -34,10 +34,8 @@ abstract class TestCase extends OrchestraTestCase
     protected function getPackageProviders($app): array
     {
         // Version-specific providers: Filament 4+ ships the schema components in the Schemas provider;
-        // Filament 3 views need the @capture directive provider.
         $versionSpecific = array_values(array_filter([
             'Filament\\Schemas\\SchemasServiceProvider',
-            'RyanChandler\\BladeCaptureDirective\\BladeCaptureDirectiveServiceProvider',
         ], 'class_exists'));
 
         return [

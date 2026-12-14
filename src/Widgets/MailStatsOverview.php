@@ -19,7 +19,7 @@ class MailStatsOverview extends StatsOverviewWidget
     protected function getStats(): array
     {
         $stats = app(MailStats::class);
-        $days = (int) ($this->filters['period'] ?? 7);
+        $days = (int) ($this->pageFilters['period'] ?? 7);
         $from = Carbon::now()->subDays($days);
         $to = Carbon::now();
 
