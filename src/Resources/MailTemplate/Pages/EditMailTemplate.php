@@ -50,7 +50,7 @@ class EditMailTemplate extends EditRecord
                 ->label('Send Test')
                 ->icon('heroicon-o-paper-airplane')
                 ->color('info')
-                ->form([
+                ->schema([
                     TextInput::make('email')
                         ->label('Recipient Email')
                         ->email()
